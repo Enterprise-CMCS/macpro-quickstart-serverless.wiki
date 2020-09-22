@@ -1,0 +1,1 @@
+instructions on installing serverless on mac
