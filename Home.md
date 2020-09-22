@@ -1,6 +1,6 @@
 Welcome to the macpro-quickstart-serverless wiki!
 
-_The starting point for learning m ore about the macpro-quickstart-serverless project._
+_The starting point for learning more about the macpro-quickstart-serverless project._
 
 ### What is this?
 This is the wiki for the macpro-quickstart-serverless project. It intends to be a home for how-to guides, background information, and assorted documentation.
