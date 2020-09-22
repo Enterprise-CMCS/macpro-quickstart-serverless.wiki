@@ -8,5 +8,5 @@ This project's application is deployed with the [Serverless Application Framewor
 - Open a terminal
 - Run: `npm install -g serverless@1.82.0`
 
-
-
+### Notes
+- The version of serverless that this project (or your fork) is using will change over time.  This wiki page might not be updated in lock step.  Be sure to check for what version of serverless should be installed, and substitute that version for 1.82.0 in the steps above.
