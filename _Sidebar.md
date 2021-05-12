@@ -2,7 +2,7 @@
   * Design
     * [Authentication and Authorization Strategy](./Design%3A--Authentication-and-Authorization-Strategy)
   * How to
-    * [confgure an Okta SAML application](./How-to%3A--confgure-an-Okta-SAML-application)
+    * [configure an Okta SAML application](./How-to%3A--configure-an-Okta-SAML-application)
     * [configure okta for an environment](./How-to%3A--configure-okta-for-an-environment)
     * [create an SSM parameter](./How-to%3A--create-an-SSM-parameter)
     * [get cloudformation stack outputs](./How-to%3A--get-cloudformation-stack-outputs)
