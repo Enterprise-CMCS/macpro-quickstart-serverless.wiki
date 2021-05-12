@@ -8,7 +8,7 @@ The quickstart allows Okta to optionally be used as a means of authentication.  
 - Admin permissions for the Okta Application.
 
 ### Steps
-- [Create an SSM Parameter](./How-to:--create-an-SSM-parameter.md) of type SecureString at path /configuration/mybranch/okta_metadata_url.  The parameters value should be the requisite Okta SAML Metadata URL.
+- [Create an SSM Parameter](How-to:--create-an-SSM-parameter) of type SecureString at path /configuration/mybranch/okta_metadata_url.  The parameters value should be the requisite Okta SAML Metadata URL.
 - Deploy the 'mybranch' environment in the usual way.  If 'mybranch' was previously deployed, you may rerun the deployment.  If 'mybranch' has yet to be deployed, you may push the new branch and it will deploy.
 - Find and copy/note the user pool id built for the environment.
 - Find and copy/note the domain name of the Okta Cognito Idendity Provider Application.
