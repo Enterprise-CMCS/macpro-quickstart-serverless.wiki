@@ -1,5 +1,4 @@
   * [Home](./Home)
-  * [Authentication and Authorization Strategy](./Authentication and Authorization Strategy)
   * How to
     * [configure okta for an environment](./How-to%3A--configure-okta-for-an-environment)
     * [install Node.js](./How-to%3A--install-Node.js)
