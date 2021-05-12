@@ -9,11 +9,11 @@ The quickstart allows Okta to optionally be used as a means of authentication.  
 
 ### Steps
 - [Create an SSM Parameter](https://github.com/CMSgov/macpro-quickstart-serverless/wiki/How-to:--create-an-SSM-parameter) of type SecureString at path /configuration/mybranch/okta_metadata_url.  The parameters value should be the requisite Okta SAML Metadata URL.
-- Deploy the 'mybranch' environment in the usual way.  If 'mybranch' was previously deployed, you may rerun the deployment.  If 'mybranch' has yet to be deployed, you may push the new branch and it will deploy.
+- Deploy the 'mybranch' environment in the usual way.  If 'mybranch' was previously deployed, you may [rerun the deployment](https://github.com/CMSgov/macpro-quickstart-serverless/wiki/How-to:--rerun-a-github-actions-workflow).  If 'mybranch' has yet to be deployed, you may push the new branch and it will deploy.
 - Find and copy/note the user pool id built for the environment.
 - Find and copy/note the domain name of the Okta Cognito Idendity Provider Application.
 - Find and copy/note the 'mybranch' application's endpoint... the URL of the application.
-- Configure the Okta application with the user pool id, idenetity provider client domain name, and application endpoint.  Note:  The 'mybranch' environment's Okta login capability will not function correctly until this step is completed.
+- [Configure the Okta application](https://github.com/CMSgov/macpro-quickstart-serverless/wiki/How-to:--configure-an-Okta-SAML-application) with the user pool id, idenetity provider client domain name, and application endpoint.  Note:  The 'mybranch' environment's Okta login capability will not function correctly until this step is completed.
 
 ### Notes
 -
