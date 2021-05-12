@@ -1,6 +1,4 @@
 
-## How-To:  Configure an environment with Okta authentication.
-
 The quickstart allows Okta to optionally be used as a means of authentication.  This How To guide walks through the steps needed to configure a branch/environment to be connected to Okta.  The 'uat' branch/environment will be used as an example.  Please substitute your branch name for 'mybranch' where appropriate.
 
 ### Prerequisites
@@ -18,4 +16,4 @@ The quickstart allows Okta to optionally be used as a means of authentication.  
 - Configure the Okta application with the user pool id, idenetity provider client domain name, and application endpoint.  Note:  The 'mybranch' environment's Okta login capability will not function correctly until this step is completed.
 
 ### Notes
-- 
+-
