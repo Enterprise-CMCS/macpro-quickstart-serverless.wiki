@@ -12,4 +12,4 @@ This How-To guide details creating parameters in AWS Systems Manager Parameter S
 - Follow the Amazon provided instructions for [creating an SSM parameter using the CLI](https://docs.aws.amazon.com/systems-manager/latest/userguide/param-create-cli.html)
 
 ### Notes
-- All SSM parameters used by the quickstart are expected to be of type SecureString.  This could possibly change in the future, but all are SecureStrings as of this writing.  Be sure to check the services' README files for an authoritative list of possible SSM parameters, their types, and purpose.
+- All SSM parameters used by the quickstart are expected to be of type SecureString.  This could change in the future, but all parameters are SecureStrings as of this writing.
