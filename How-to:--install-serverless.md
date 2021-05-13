@@ -2,7 +2,7 @@ This project's application is deployed with the [Serverless Application Framewor
 
 ### Prerequisites
 
-- [install Node.js](./How-to%3A--install-Node.js)
+- [install Node.js](./How-to%3A--Install-Node.js)
 
 ### Steps
 - Open a terminal
