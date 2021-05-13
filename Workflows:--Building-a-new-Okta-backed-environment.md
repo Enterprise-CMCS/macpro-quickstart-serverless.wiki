@@ -1,5 +1,5 @@
 
-This Workflow details the end to end procedure for building a new environment backed by Okta.  This is commonly done for higher environments (master, val, prod, etc.) for CMS projects that fork this repository.  For this guide, we will assume we are building a new environment entitled 'val'; val is considered a higher environment upstream of the 'master' branch.
+This Workflow details the end to end procedure for building a new environment backed by Okta.  This is commonly done for higher environments (master, val, prod, etc.) for CMS projects that fork this repository.
 
 ### Prerequisites
 *The underlying How-to guides have prerequisites, but they will not be reiterated here*
