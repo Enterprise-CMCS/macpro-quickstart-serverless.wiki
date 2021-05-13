@@ -1,7 +1,7 @@
 TestCafe is a node.js testing utility.  It is used to run end to end browser tests for the macpro-quickstart-serverless application.  
 
 ### Prerequisites
-- [install Node.js](./How-to%3A--install-Node.js)
+- [install Node.js](./How-to%3A--Install-Node.js)
 
 ### Steps
 - Open a terminal
