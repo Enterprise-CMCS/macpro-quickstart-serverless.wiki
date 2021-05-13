@@ -20,6 +20,17 @@ This How-To will walk through configuring an existing Okta SAML application to p
 - For Single sign on URL, enter:  https://\<value of UserPoolClientDomain\>/saml2/idpresponse   For example, what you enter should look similar to https://mybranch-login-2nrvpmnp9siqu2840m307u7nc5.auth.us-east-1.amazoncognito.com/saml2/idpresponse
 - Check the box titled "Use this for Recipient URL and Destination URL"
 - For Audience URI (SP Entity ID), enter:  urn:amazon:cognito:sp:\<value of UserPoolId>  For example, what you enter should look similar to urn:amazon:cognito:sp:us-east-1_p2yc1h2jK
+- Set the Application username field/box to Okta username.
+- Set the Attribute Statements section according to the following table:
+| Name  | Name Format | Value | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress | Unspecified | user.email | Default Cognito Attribute |
+| http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname | Unspecified | user.firstName
+
+ | Default Cognito Attribute |
+| http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname | Unspecified | user.lastName
+
+ | Default Cognito Attribute |
 - Click Next
 - Click Finish
 
