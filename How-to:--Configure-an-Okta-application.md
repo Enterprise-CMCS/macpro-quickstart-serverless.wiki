@@ -6,8 +6,8 @@ This How-To will walk through configuring an existing Okta SAML application to p
 ### Prerequisites
 - An Okta SAML Application.
 - Admin permissions for the Okta Application.
-- The user pool id of the mybranch environment.  This can be found by looking at [CloudFormation stack outputs](https://github.com/CMSgov/macpro-quickstart-serverless/wiki/How-to:--Get-cloudformation-stack-outputs.md) for the ui-auth-mybranch stack, and finding the UserPoolId output value.
-- The Cognito user pool client domain for the mybranch environment.  This can be found by looking at [CloudFormation stack outputs](https://github.com/CMSgov/macpro-quickstart-serverless/wiki/How-to:--Get-cloudformation-stack-outputs.md) for the ui-auth-mybranch stack, and finding the UserPoolClientDomain output value.
+- The user pool id of the mybranch environment.  This can be found by looking at [CloudFormation stack outputs](./How-to:--Get-cloudformation-stack-outputs.md) for the ui-auth-mybranch stack, and finding the UserPoolId output value.
+- The Cognito user pool client domain for the mybranch environment.  This can be found by looking at [CloudFormation stack outputs](./How-to:--Get-cloudformation-stack-outputs.md) for the ui-auth-mybranch stack, and finding the UserPoolClientDomain output value.
 
 ### Steps
 - Login to the Okta application that is being configured.
