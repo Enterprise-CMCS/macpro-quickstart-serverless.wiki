@@ -26,9 +26,7 @@ This How-To will walk through configuring an existing Okta SAML application to p
 | ------------- | ------------- | ------------- | ------------- |
 | http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress | Unspecified | user.email | Default Cognito Attribute |
 | http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname | Unspecified | user.firstName | Default Cognito Attribute |
-| http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname | Unspecified | user.lastName
-
- | Default Cognito Attribute |
+| http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname | Unspecified | user.lastName | Default Cognito Attribute |
 - Click Next
 - Click Finish
 
