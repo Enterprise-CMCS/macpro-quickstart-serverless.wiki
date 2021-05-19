@@ -2,8 +2,8 @@ Fast, reliable, and secure dependency management for NodeJS projects. Yarn cache
 
 ### Prerequisites:
 1. macOS:  This is the only platform this project supports
-1. [NodeJS](https://github.com/CMSgov/macpro-quickstart-serverless/wiki/How-to:--install-Node.js)
-1. [Homebrew](https://github.com/CMSgov/macpro-quickstart-serverless/wiki/How-to:--install-Homebrew)
+1. [NodeJS](https://github.com/CMSgov/macpro-quickstart-serverless/wiki/How-to:--install-Node.js): NodeJS Runtime
+1. [Homebrew](https://github.com/CMSgov/macpro-quickstart-serverless/wiki/How-to:--install-Homebrew): A macOS package manager
 
 ### Steps:
 1. Open and run the following command in terminal:
