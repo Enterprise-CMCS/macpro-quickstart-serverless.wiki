@@ -2,7 +2,7 @@
 
 ### Prerequisites:
 1. macOS:  This is the only platform this project supports
-1. [Homebrew](https://github.com/CMSgov/macpro-quickstart-serverless/wiki/Install-Homebrew)
+1. [Homebrew](https://github.com/CMSgov/macpro-quickstart-serverless/wiki/How-to%3A--install-Homebrew)
 
 ### Steps:
 1. Open a terminal and run this command:
