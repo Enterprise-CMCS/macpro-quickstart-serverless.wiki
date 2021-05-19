@@ -1,5 +1,8 @@
 The AWS Command Line Interface (CLI) is a unified tool to manage your AWS services. With just one tool to download and configure, you can control multiple AWS services from the command line and automate them through scripts.
 
+### Notes:
+- There are two versions of the AWS CLI available. Version 2 is the only officially supported version for the macpro-quickstart-serverless project, however both v1 and v2 should work. If you have the option, install AWS CLI 2.
+
 ### Prerequisites:
 1. macOS:  This is the only platform this project supports
 
