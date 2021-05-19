@@ -6,6 +6,7 @@
     * [Configure an environment for Okta](./How-to%3A--Configure-an-environment-for-Okta)
     * [Create an SSM parameter](./How-to%3A--Create-an-SSM-parameter)
     * [Get cloudformation stack outputs](./How-to%3A--Get-cloudformation-stack-outputs)
+    * [Clone this repo](./How-to:--clone-this-repo)
     * [Install Homebrew](./How-to%3A--install-Homebrew)
     * [Install Git](./How-to%3A--install-Git)
     * [Install nvm](./How-to%3A--install-Node.js)
