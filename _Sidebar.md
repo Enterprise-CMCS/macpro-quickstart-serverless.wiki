@@ -11,6 +11,7 @@
     * [Install Git](./How-to%3A--install-Git)
     * [Install nvm](./How-to%3A--install-Node.js)
     * [Install Node.js](./How-to%3A--Install-Node.js)
+    * [Install Java](./How-to:--install-Java)
     * [Install AWS CLI](./How-to:--install-AWS-CLI)
     * [Install awslogs](./How-to:--install-awslogs)
     * [Install Docker Desktop](./How-to:--install-Docker-Desktop)
