@@ -28,8 +28,9 @@ Fast, reliable, and secure dependency management for NodeJS projects. Yarn cache
    ```
 3. Run the following command in terminal after saving the .bash_profile file:
    ```
-   source ~/.bash_profile or open a new terminal window
+   source ~/.bash_profile 
    ```
+   or open a new terminal window.
 4. Run `ctkey`.
    - Select Username and password.
    - Enter your cloudtamer username and password
