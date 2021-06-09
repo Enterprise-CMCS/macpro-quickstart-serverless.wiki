@@ -13,9 +13,9 @@ To tail cloudwatch logs from the commandline using awslogs command
       ```
       where /var/log/syslog is the desired log group name
   - Time filtering
-    - --start='21/3/2021 14:23'
-    - --start='2h ago'
-    - --start='2d ago' --end='1h ago'
+    - `--start='21/3/2021 14:23'`
+    - `--start='2h ago'`
+    - `--start='2d ago' --end='1h ago'`
 
 
 ### Example:
