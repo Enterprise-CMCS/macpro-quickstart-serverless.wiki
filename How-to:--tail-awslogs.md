@@ -1,4 +1,4 @@
-To tail cloudwatch logs from the commandline using awslogs command
+To tail cloudwatch logs from the command line using awslogs command
 ### Prerequisites:
 1. install awslogs
 
