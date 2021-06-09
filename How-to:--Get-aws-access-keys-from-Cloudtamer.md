@@ -1,7 +1,7 @@
-Fast, reliable, and secure dependency management for NodeJS projects. Yarn caches every package it has downloaded, so it never needs to download the same package again. It also does almost everything concurrently to maximize resource utilization. This means even faster installs. Using a detailed but concise lockfile format and a deterministic algorithm for install operations, Yarn is able to guarantee that any installation that works on one system will work exactly the same on another system. Yarn uses checksums to verify the integrity of every installed package before its code is executed.
+To generate access keys for one of the aws accounts through cloudtamer, use the steps below. 
 
 ### Prerequisites:
-1. macOS:  This is the only platform this project supports
+1. macOS:  This is the only platform this project supports so far.
 
 
 ### Steps:
@@ -28,8 +28,9 @@ Fast, reliable, and secure dependency management for NodeJS projects. Yarn cache
    ```
 3. Run the following command in terminal after saving the .bash_profile file:
    ```
-   source ~/.bash_profile or open a new terminal window
+   source ~/.bash_profile 
    ```
+   or open a new terminal window.
 4. Run `ctkey`.
    - Select Username and password.
    - Enter your cloudtamer username and password
