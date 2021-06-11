@@ -23,7 +23,7 @@ All Operating systems:
   ```
   To upgrade to a newer version, just run the above steps again.
 
-## Manual Docker Invocation:
+### Manual Docker Invocation:
 The above packages pull the docker image and install a shell script wrapper. In some cases you may want to run the docker image directly.
 
 To pull the docker image:
