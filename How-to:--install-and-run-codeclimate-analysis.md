@@ -6,7 +6,7 @@ The Code Climate CLI is distributed and run as a Docker image. The engines that 
 On macOS, we recommend using Docker for Mac.
 
 ### Installation:
-##macOS:
+macOS:
   ```
   brew tap codeclimate/formulae
   brew install codeclimate
@@ -16,14 +16,14 @@ On macOS, we recommend using Docker for Mac.
   brew update
   brew upgrade codeclimate
   ```
-##All Operating systems:
+All Operating systems:
   ```
   curl -L https://github.com/codeclimate/codeclimate/archive/master.tar.gz | tar xvz
   cd codeclimate-* && sudo make install
   ```
   To upgrade to a newer version, just run the above steps again.
 
-##Manual Docker Invocation:
+Manual Docker Invocation:
 The above packages pull the docker image and install a shell script wrapper. In some cases you may want to run the docker image directly.
 
 To pull the docker image:
@@ -42,13 +42,13 @@ To invoke the CLI via Docker:
   ```
 
 
-###Project Setup
+### Project Setup
 
-##Plugin installation
+## Plugin installation
 Plugins, or "engines", are the docker images that run analysis tools. Many different plugins are supported, and will only install the ones necessary to run analysis. As part of setting up your project, it is recommended to run ```codeclimate engines:install``` from within your repository before running ```codeclimate analyze```, and after adding any new plugins to your configuration file.
 
 
-###Running Analysis
+### Running Analysis
 Run the following command from the project root directory:
    ```
    codeclimate analyze
@@ -57,7 +57,7 @@ Run the following command from the project root directory:
 
 
 
-##Environment Variables
+## Environment Variables
 To run codeclimate in debug mode:
   ```
   CODECLIMATE_DEBUG=1 codeclimate analyze
@@ -67,7 +67,7 @@ Prints additional information about the analysis steps, including any stderr pro
 
 
 
-###Commands
+### Commands
 A list of available commands is accessible by running codeclimate or codeclimate help.
 ```
 $ codeclimate help
