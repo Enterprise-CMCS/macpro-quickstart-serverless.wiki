@@ -20,15 +20,14 @@ AWS_SECRET_ACCESS_KEY specifies the AWS secret key used as part of the credentia
 This variable specifies the AWS Region to send requests to for commands requested.
 **REQUIRED:** Yes
 
-
-Name: CODE_CLIMATE_ID
-Purpose: 
+### CODE_CLIMATE_ID
+**Purpose**: 
 This is the Test Reporter ID. Each repository added to Code Climate is automatically assigned a unique Test Reporter ID. When you run the test reporter, it submits your coverage data to Code Climate and includes this ID (which it reads from the environment) so we can map the data to the correct repository.
-REQUIRED: Yes
+**REQUIRED:** Yes
 
-Name: SLACK_WEBHOOK_URL
-Purpose: 
+### SLACK_WEBHOOK_URL
+**Purpose:** 
 This variable is enabled for slack integration, a value for SLACK_WEBHOOK_URL is set in github actions secret.
 Incoming Webhooks are a simple way to post messages from apps into Slack. 
 Creating an Incoming Webhook gives you a unique URL to which you send a JSON payload with the message text and some options.
-REQUIRED: No
+**REQUIRED:** No
