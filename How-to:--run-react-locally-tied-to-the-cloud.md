@@ -20,6 +20,7 @@ services/stream-functions
 services/ui
 services/ui-auth
 services/ui-src
+
 3. Set up ctkey functionality
 
 i. Copy the following code snippet
@@ -62,6 +63,7 @@ Paste code snippet (from above)
 In terminal, open ~/.zshrc
 Search for source and add a new line beneath with source ~/.bash_profile
 To persist these changes to your current terminal window run source ~/.zshrc
+
 5. Connect to cloudvpn
 
 6. In terminal run ctkey
@@ -73,9 +75,11 @@ iv. Select Role (ex. MDCT Developer Admin)
 v. Copy the output (this should be several export statements)
 vi. In terminal, in the ui-src directory, paste the contents and hit enter
 vii. This will add temporary aliases for your connection information but will be lost on future uses
+
 7. Start the dev server
 
 i. In terminal, run `./dev local`
+
 8. Navigate to ${ROOT}/services/ui-src
 
 9. Run the local configuration script
@@ -84,9 +88,11 @@ i. This script will run and retrieve all the cognito environment variables requi
 ii. `sh configureLocal.sh <branchName>` (ex. sh configureLocal.sh feature-my-branch)
 iii. Confirm success by checking `${ROOT}/services/ui-src/public/env-config.js`
 a. Cognito values should no longer say placeholder, but instead have specific values
+
 10. Signup for a cognito account in the app
 
 i. Navigate to `http://localhost:3000/#/signup`
+
 11. Login with your new credentials `http://localhost:3000/#/login`
 
 ### Notes
