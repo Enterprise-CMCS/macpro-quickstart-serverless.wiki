@@ -12,6 +12,7 @@ To use the macpro quickstart project for your own project, follow the instructio
   - In the left sidebar, click the code ql workflow.
   - To delete the workflow run, use the  drop-down menu(...), and select Delete workflow run.
   - Review the confirmation prompt and click Yes, permanently delete this workflow run.
+
 From the command line:
   - `rm -rf .github/workflows/codeql*`
   - `git commit & push`
