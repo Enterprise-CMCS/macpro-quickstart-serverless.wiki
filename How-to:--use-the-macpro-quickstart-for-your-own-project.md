@@ -32,7 +32,7 @@ From the command line:
 6. Clone the wiki  
   - Need to make a single page first after that you can copy the "clone this wiki" url … that's the url to push
 7.  If your repo is private:
- `rm -rf -.github/workflows/codeql*`
+ `rm -rf .github/workflows/codeql*`
   Remove codeql from the top level README.md file
 	 ` git commit & git push`
 8. Identify wiki pages that need updating that are Quickstart specific and update them accordingly
