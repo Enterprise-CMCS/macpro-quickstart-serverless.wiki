@@ -1,0 +1,44 @@
+To use the macpro quickstart project for your own project, follow the instructions below to setup your new environment.
+
+
+### Steps:
+1. Enable dependabot alerts, dependency graph, and dependabot security updates:
+`repository's Settings page, click the new Security & analysis tab on the left, and then click Enable next to dependency graph,dependabot alerts,  Dependabot security updates. `
+2. Get rid of code ql workflow.
+ Note: Write access to the repository is required to perform these steps.
+ From the console:
+  - On GitHub, navigate to the main page of the repository.
+  - Under your repository name, click Actions.
+  - In the left sidebar, click the code ql workflow.
+  - To delete the workflow run, use the  drop-down menu(...), and select Delete workflow run.
+  - Review the confirmation prompt and click Yes, permanently delete this workflow run.
+From the command line:
+  - `rm -rf .github/workflows/codeql*`
+  - `git commit & push`
+3. Disable actions before pushing
+  - On GitHub, navigate to the main page of the repository.
+  - Under your repository name, click  Settings.
+  - In the left sidebar, click Actions.
+  - Under Actions permissions, select Disable Actions.
+4. Create your new repo:
+   Fork or clone mirror (clone mirror is most likely the cms work flow)
+`https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/creating-a-repository-on-github/duplicating-a-repository`
+5. Delete all branches except master (via cli or within GitHub)
+ Delete branch locally
+`git branch -d localBranchName`
+ Delete branch remotely
+`git push origin --delete remoteBranchName`
+	 - make sure default branch is set correctly
+6. Clone the wiki  
+  - Need to make a single page first after that you can copy the "clone this wiki" url … that's the url to push
+7.  If your repo is private:
+ `rm -rf -.github/workflows/codeql*`
+  Remove codeql from the top level README.md file
+	 ` git commit & git push`
+8. Identify wiki pages that need updating that are Quickstart specific and update them accordingly
+9. Update environment variables
+10. See setup (get out of the ses sandbox):
+`https://docs.aws.amazon.com/ses/latest/DeveloperGuide/request-production-access.html`
+11. Verify email address:
+`https://docs.aws.amazon.com/ses/latest/DeveloperGuide/verify-email-addresses-procedure.html`
+12. ssm parameters: go into each service and look at the readme.md file and add each ssm parameter defined in each service
