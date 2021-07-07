@@ -25,7 +25,9 @@ From the command line:
    Fork or clone mirror (clone mirror is most likely the cms work flow)
 `https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/creating-a-repository-on-github/duplicating-a-repository`
 5. Delete all branches except master (via cli or within GitHub)
+
  Delete branch locally
+
 `git branch -d localBranchName`
  Delete branch remotely
 `git push origin --delete remoteBranchName`
