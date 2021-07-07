@@ -29,9 +29,12 @@ From the command line:
  Delete branch locally
 
 `git branch -d localBranchName`
+
  Delete branch remotely
+
 `git push origin --delete remoteBranchName`
-	 - make sure default branch is set correctly
+
+ - make sure default branch is set correctly
 6. Clone the wiki  
   - Need to make a single page first after that you can copy the "clone this wiki" url … that's the url to push
 7.  If your repo is private:
