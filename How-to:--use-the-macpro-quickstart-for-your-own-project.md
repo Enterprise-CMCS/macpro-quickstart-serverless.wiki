@@ -46,9 +46,16 @@ From the command line:
   - In the left sidebar, click Actions.
   - Under Actions permissions, select Disable Actions.
 
-8. Identify wiki pages that need updating that are Quickstart specific and update them accordingly
+8. Remove quickstart specific references:
+   Identify wiki pages that need updating that are Quickstart specific and update them accordingly. 
 
-9. Update environment variables
+9. Update environment variables:
+   Your repo will need a few required env variables (github secrets) 
+   "AWS_DEFAULT_REGION" 
+   "AWS_ACCESS_KEY_ID" (obtained from aws account)
+   "AWS_SECRET_ACCESS_KEY" (obtained from aws account)
+   "SLACK_WEBHOOK_URL" (optional)
+   "CODE_CLIMATE_ID" (optional)
 
 10. See setup (get out of the ses sandbox):
 `https://docs.aws.amazon.com/ses/latest/DeveloperGuide/request-production-access.html`
