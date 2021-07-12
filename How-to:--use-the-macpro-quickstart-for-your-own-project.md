@@ -16,6 +16,7 @@ To use the macpro quickstart project for your own project, follow the instructio
   `git push origin --delete remoteBranchName`
 
 3. Set the default branch to whatever branch you like. Typically this is master, main, or develop based on your preference. The quickstart uses master as the default.
+
 `https://docs.github.com/en/github/administering-a-repository/managing-branches-in-your-repository/changing-the-default-branch`
 
 3. Clone the wiki  
