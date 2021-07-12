@@ -15,7 +15,9 @@ To use the macpro quickstart project for your own project, follow the instructio
    Delete branch remotely
   `git push origin --delete remoteBranchName`
 
- - make sure default branch is set correctly
+3. Set the default branch to whatever branch you like. Typically this is master, main, or develop based on your preference. The quickstart uses master as the default.
+`https://docs.github.com/en/github/administering-a-repository/managing-branches-in-your-repository/changing-the-default-branch`
+
 3. Clone the wiki  
   - Need to make a single page first after that you can copy the "clone this wiki" url … that's the url to push
 
