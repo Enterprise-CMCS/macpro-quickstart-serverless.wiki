@@ -5,7 +5,8 @@ To use the macpro quickstart project for your own project, follow the instructio
 1. Enable dependabot alerts, dependency graph, and dependabot security updates:
 `repository's Settings page, click the new Security & analysis tab on the left, and then click Enable next to dependency graph,dependabot alerts,  Dependabot security updates. `
 2. If your repository is going to be a private repo you will need to get rid of code ql workflow. 
- Note: Write access to the repository is required to perform these steps.
+ 
+Note: Write access to the repository is required to perform these steps.
  From the console:
   - On GitHub, navigate to the main page of the repository.
   - Under your repository name, click Actions.
