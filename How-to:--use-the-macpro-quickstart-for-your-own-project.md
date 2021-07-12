@@ -19,12 +19,12 @@ To use the macpro quickstart project for your own project, follow the instructio
 
 `https://docs.github.com/en/github/administering-a-repository/managing-branches-in-your-repository/changing-the-default-branch`
 
-3. Clone the wiki  
+4. Clone the wiki  
   - Need to make a single page first after that you can copy the "clone this wiki" url … that's the url to push
 
-4. Enable dependabot alerts, dependency graph, and dependabot security updates:
+5. Enable dependabot alerts, dependency graph, and dependabot security updates:
 `repository's Settings page, click the new Security & analysis tab on the left, and then click Enable next to dependency graph,dependabot alerts,  Dependabot security updates. `
-5. If your repository is going to be a private repo you will need to get rid of code ql workflow. 
+6. If your repository is going to be a private repo you will need to get rid of code ql workflow. 
  
 Note: Write access to the repository is required to perform these steps.
  From the console:
@@ -37,19 +37,19 @@ Note: Write access to the repository is required to perform these steps.
 From the command line:
   - `rm -rf .github/workflows/codeql*`
   - `git commit & push`
-6. Disable actions before pushing
+7. Disable actions before pushing
   - On GitHub, navigate to the main page of the repository.
   - Under your repository name, click  Settings.
   - In the left sidebar, click Actions.
   - Under Actions permissions, select Disable Actions.
-7.  If your repo is private:
+8.  If your repo is private:
  `rm -rf .github/workflows/codeql*`
   Remove codeql from the top level README.md file
 	 ` git commit & git push`
-8. Identify wiki pages that need updating that are Quickstart specific and update them accordingly
-9. Update environment variables
-10. See setup (get out of the ses sandbox):
+9. Identify wiki pages that need updating that are Quickstart specific and update them accordingly
+10. Update environment variables
+11. See setup (get out of the ses sandbox):
 `https://docs.aws.amazon.com/ses/latest/DeveloperGuide/request-production-access.html`
-11. Verify email address:
+12. Verify email address:
 `https://docs.aws.amazon.com/ses/latest/DeveloperGuide/verify-email-addresses-procedure.html`
-12. ssm parameters: go into each service and look at the readme.md file and add each ssm parameter defined in each service
+13. ssm parameters: go into each service and look at the readme.md file and add each ssm parameter defined in each service
