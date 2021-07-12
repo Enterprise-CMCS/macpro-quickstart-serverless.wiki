@@ -52,9 +52,13 @@ From the command line:
 9. Update environment variables:
    Your repo will need a few required env variables (github secrets) 
    "AWS_DEFAULT_REGION" 
+
    "AWS_ACCESS_KEY_ID" (obtained from aws account)
+
    "AWS_SECRET_ACCESS_KEY" (obtained from aws account)
+
    "SLACK_WEBHOOK_URL" (optional)
+
    "CODE_CLIMATE_ID" (optional)
 
 10. See setup (get out of the ses sandbox):
