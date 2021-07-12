@@ -9,13 +9,11 @@ To use the macpro quickstart project for your own project, follow the instructio
 `https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/creating-a-repository-on-github/duplicating-a-repository`
 2. Delete all branches except master (via cli or within GitHub)
 
- Delete branch locally
+   Delete branch locally
+  `git branch -d localBranchName`
 
-`git branch -d localBranchName`
-
- Delete branch remotely
-
-`git push origin --delete remoteBranchName`
+   Delete branch remotely
+  `git push origin --delete remoteBranchName`
 
  - make sure default branch is set correctly
 3. Clone the wiki  
