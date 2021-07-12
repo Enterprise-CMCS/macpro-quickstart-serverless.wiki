@@ -4,7 +4,8 @@ To use the macpro quickstart project for your own project, follow the instructio
 ### Steps:
 
 1. Create your new repo:
-   Fork or clone mirror (clone mirror is most likely the cms work flow)
+   If this is a CMS project the most likely workflow will be a repo is created for you, then you will clone mirror.
+   For more information on how to fork or clone mirror see link below:
 `https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/creating-a-repository-on-github/duplicating-a-repository`
 2. Delete all branches except master (via cli or within GitHub)
 
