@@ -67,7 +67,9 @@ From the command line:
 11. Verify email address:
 `https://docs.aws.amazon.com/ses/latest/DeveloperGuide/verify-email-addresses-procedure.html`
 
-12. ssm parameters: go into each service and look at the readme.md file and add each ssm parameter defined in each service
+12. ssm parameters: 
+
+    Go into each service and look at the readme.md file and add each ssm parameter defined in each service
     
     For example:
 
