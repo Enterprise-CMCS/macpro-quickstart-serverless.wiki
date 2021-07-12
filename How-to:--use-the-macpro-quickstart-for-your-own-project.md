@@ -68,5 +68,7 @@ From the command line:
 `https://docs.aws.amazon.com/ses/latest/DeveloperGuide/verify-email-addresses-procedure.html`
 
 12. ssm parameters: go into each service and look at the readme.md file and add each ssm parameter defined in each service
+    
     For example:
+
     `https://github.com/CMSgov/macpro-quickstart-serverless/blob/master/services/app-api/README.md`
