@@ -61,7 +61,7 @@ From the command line:
 
    "CODE_CLIMATE_ID" (optional)
 
-10. See setup (get out of the ses sandbox):
+10. Getting your AWS account out of the SES sandbox:
 `https://docs.aws.amazon.com/ses/latest/DeveloperGuide/request-production-access.html`
 
 11. Verify email address:
