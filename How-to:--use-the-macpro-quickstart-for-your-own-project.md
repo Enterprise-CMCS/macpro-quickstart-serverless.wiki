@@ -2,9 +2,27 @@ To use the macpro quickstart project for your own project, follow the instructio
 
 
 ### Steps:
-1. Enable dependabot alerts, dependency graph, and dependabot security updates:
+
+1. Create your new repo:
+   Fork or clone mirror (clone mirror is most likely the cms work flow)
+`https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/creating-a-repository-on-github/duplicating-a-repository`
+2. Delete all branches except master (via cli or within GitHub)
+
+ Delete branch locally
+
+`git branch -d localBranchName`
+
+ Delete branch remotely
+
+`git push origin --delete remoteBranchName`
+
+ - make sure default branch is set correctly
+3. Clone the wiki  
+  - Need to make a single page first after that you can copy the "clone this wiki" url … that's the url to push
+
+4. Enable dependabot alerts, dependency graph, and dependabot security updates:
 `repository's Settings page, click the new Security & analysis tab on the left, and then click Enable next to dependency graph,dependabot alerts,  Dependabot security updates. `
-2. If your repository is going to be a private repo you will need to get rid of code ql workflow. 
+5. If your repository is going to be a private repo you will need to get rid of code ql workflow. 
  
 Note: Write access to the repository is required to perform these steps.
  From the console:
@@ -17,27 +35,11 @@ Note: Write access to the repository is required to perform these steps.
 From the command line:
   - `rm -rf .github/workflows/codeql*`
   - `git commit & push`
-3. Disable actions before pushing
+6. Disable actions before pushing
   - On GitHub, navigate to the main page of the repository.
   - Under your repository name, click  Settings.
   - In the left sidebar, click Actions.
   - Under Actions permissions, select Disable Actions.
-4. Create your new repo:
-   Fork or clone mirror (clone mirror is most likely the cms work flow)
-`https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/creating-a-repository-on-github/duplicating-a-repository`
-5. Delete all branches except master (via cli or within GitHub)
-
- Delete branch locally
-
-`git branch -d localBranchName`
-
- Delete branch remotely
-
-`git push origin --delete remoteBranchName`
-
- - make sure default branch is set correctly
-6. Clone the wiki  
-  - Need to make a single page first after that you can copy the "clone this wiki" url … that's the url to push
 7.  If your repo is private:
  `rm -rf .github/workflows/codeql*`
   Remove codeql from the top level README.md file
