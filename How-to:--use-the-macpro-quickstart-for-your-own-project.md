@@ -74,3 +74,7 @@ From the command line:
     For example:
 
     `https://github.com/CMSgov/macpro-quickstart-serverless/blob/master/services/app-api/README.md`
+
+    For more information:
+
+    `https://github.com/CMSgov/macpro-quickstart-serverless/wiki/How-to%3A--Create-an-SSM-parameter`
